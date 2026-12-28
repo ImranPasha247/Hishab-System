@@ -1,0 +1,533 @@
+<!-- website/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hishab — Smart Offline Desktop ERP for Printing Presses</title>
+    <meta name="description" content="Download Hishab — ultra-light 2.7 MB offline-first Windows desktop ERP for digital and laser printing presses with custom service billing, due ledger, staff mode, and auto drive backups.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Floating Glass Navigation -->
+    <div class="site-navbar-wrap">
+        <header class="site-navbar">
+            <a href="#top" class="brand-link">
+                <img src="assets/hishab-icon.png" alt="Hishab Icon" class="brand-icon">
+                <span class="brand-text-group">
+                    <span class="brand-name">Hishab</span>
+                    <span id="nav-version-badge" class="brand-version">v1.0.0</span>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="#features" class="nav-link" data-i18n="navFeatures">Features</a>
+                <a href="#how-it-works" class="nav-link" data-i18n="navHow">How It Works</a>
+                <a href="#privacy" class="nav-link" data-i18n="navPrivacy">Privacy</a>
+                <a href="#faq" class="nav-link" data-i18n="navFaq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-toggle" role="group" aria-label="Language Switch">
+                    <button type="button" id="lang-btn-en" class="lang-btn active" onclick="setSiteLanguage('en')">EN</button>
+                    <button type="button" id="lang-btn-bn" class="lang-btn" onclick="setSiteLanguage('bn')">বাংলা</button>
+                </div>
+                <a href="#" class="nav-wa-btn whatsapp-link" target="_blank" rel="noopener">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.51.07-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.62-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.71.81 2 .95.3.15.49.22.56.35.08.13.08.73-.17 1.43z"/></svg>
+                    <span data-i18n="navWhatsApp">WhatsApp</span>
+                </a>
+                <button type="button" class="nav-download-btn" onclick="startWindowsDownload()">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span data-i18n="navDownload">Download</span>
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span data-i18n="heroBadge">Windows 10 / 11 (64-bit) • Offline SQLite • Only 2.7 MB</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span data-i18n="heroTitlePart1">Smart Offline Accounting &amp; Press ERP for</span>
+                        <span class="hero-highlight" data-i18n="heroTitleHighlight">Modern Print Shops</span>
+                    </h1>
+
+                    <p class="hero-subtitle" data-i18n="heroSubtitle">
+                        Create custom printing services, calculate bills live, track customer dues from Day 1, and let staff forward job slips — without exposing a single taka of your business data.
+                    </p>
+
+                    <div class="hero-cta-row">
+                        <button type="button" class="btn-primary-download" onclick="startWindowsDownload()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span id="hero-download-label" data-i18n="heroDownloadBtn">Download for Windows (.exe — 2.7 MB)</span>
+                        </button>
+                        <a href="#" class="btn-secondary-whatsapp whatsapp-link" target="_blank" rel="noopener">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.51.07-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.62-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.71.81 2 .95.3.15.49.22.56.35.08.13.08.73-.17 1.43z"/></svg>
+                            <span data-i18n="heroWhatsAppBtn">Activate on WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-meta-row">
+                        <span class="hero-meta-item">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span data-i18n="heroMeta1">Zero monthly server bill</span>
+                        </span>
+                        <span class="hero-meta-item">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span data-i18n="heroMeta2">Auto D:\ drive backup</span>
+                        </span>
+                        <span class="hero-meta-item">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span data-i18n="heroMeta3">English &amp; বাংলা ready</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Interactive 5-Tab Desktop App Preview -->
+                <div class="preview-showcase" aria-label="Interactive Hishab App Preview">
+                    <div class="preview-window-bar">
+                        <div class="window-dots" aria-hidden="true">
+                            <span class="window-dot red"></span>
+                            <span class="window-dot yellow"></span>
+                            <span class="window-dot green"></span>
+                        </div>
+                        <span class="window-title">Hishab Desktop ERP — Windows App</span>
+                        <span class="window-status">SQLite WAL</span>
+                    </div>
+
+                    <div class="preview-tabs" role="tablist">
+                        <button type="button" class="preview-tab-btn active" data-preview-tab="dashboard" onclick="switchPreviewTab('dashboard')" data-i18n="tabDashboard">Dashboard</button>
+                        <button type="button" class="preview-tab-btn" data-preview-tab="billing" onclick="switchPreviewTab('billing')" data-i18n="tabBilling">Live Billing</button>
+                        <button type="button" class="preview-tab-btn" data-preview-tab="dues" onclick="switchPreviewTab('dues')" data-i18n="tabDues">Due &amp; Ledger</button>
+                        <button type="button" class="preview-tab-btn" data-preview-tab="staff" onclick="switchPreviewTab('staff')" data-i18n="tabStaff">Staff Mode</button>
+                        <button type="button" class="preview-tab-btn" data-preview-tab="security" onclick="switchPreviewTab('security')" data-i18n="tabSecurity">ID &amp; Lock</button>
+                    </div>
+
+                    <div class="preview-app-shell">
+                        <aside class="mock-sidebar" aria-hidden="true">
+                            <div class="mock-side-brand">
+                                <span class="mock-side-dot">H</span>
+                                <span>Hishab</span>
+                            </div>
+                            <div class="mock-side-item active" data-side-tab="dashboard">Dashboard</div>
+                            <div class="mock-side-item" data-side-tab="billing">New Billing</div>
+                            <div class="mock-side-item" data-side-tab="dues">Due Desk</div>
+                            <div class="mock-side-item" data-side-tab="staff">Job Slips</div>
+                            <div class="mock-side-item" data-side-tab="security">My Profile</div>
+                        </aside>
+
+                        <div class="mock-main">
+                            <!-- Tab 1: Dashboard -->
+                            <div class="preview-panel active" id="preview-panel-dashboard">
+                                <div class="mock-header-line">
+                                    <span class="mock-heading">Executive Press Dashboard</span>
+                                    <span class="mock-chip green">Live Local DB</span>
+                                </div>
+                                <div class="mock-kpi-grid">
+                                    <div class="mock-kpi">
+                                        <span>Today's Sales</span>
+                                        <strong>৳ 48,500</strong>
+                                    </div>
+                                    <div class="mock-kpi">
+                                        <span>Collected</span>
+                                        <strong class="green">৳ 39,200</strong>
+                                    </div>
+                                    <div class="mock-kpi">
+                                        <span>Client Due</span>
+                                        <strong class="red">৳ 9,300</strong>
+                                    </div>
+                                </div>
+                                <div class="mock-pipeline">
+                                    <div class="mock-stage s1">Pending<strong>4</strong></div>
+                                    <div class="mock-stage s2">Design<strong>3</strong></div>
+                                    <div class="mock-stage s3">Printing<strong>5</strong></div>
+                                    <div class="mock-stage s4">Ready<strong>2</strong></div>
+                                    <div class="mock-stage s5">Delivered<strong>11</strong></div>
+                                </div>
+                                <div class="mock-card">
+                                    <div class="mock-row"><strong>#INV-1048 • Karim Ads</strong><span class="mock-chip amber">Printing</span></div>
+                                    <div class="mock-row"><strong>#INV-1047 • Sunrise Media</strong><span class="mock-chip green">Ready</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 2: Live Billing -->
+                            <div class="preview-panel" id="preview-panel-billing">
+                                <div class="mock-header-line">
+                                    <span class="mock-heading">Two-Way Live Billing &amp; Cash Memo</span>
+                                    <span class="mock-chip">Auto Calc</span>
+                                </div>
+                                <div class="mock-two-col">
+                                    <div class="mock-card">
+                                        <div style="margin-bottom: 6px; font-size: 10px; font-weight: 800; color: #475569;">CUSTOM SERVICES</div>
+                                        <span class="mock-service-pill">PVC Banner</span>
+                                        <span class="mock-service-pill">Sticker</span>
+                                        <span class="mock-service-pill">X-Stand</span>
+                                        <div class="mock-row" style="margin-top: 6px;"><span>Size</span><strong>10 × 4 Feet</strong></div>
+                                        <div class="mock-row"><span>Finishing</span><strong>Eyelets + Pocket</strong></div>
+                                        <div class="mock-row"><span>Rate Tier</span><strong>Wholesale</strong></div>
+                                    </div>
+                                    <div class="mock-card">
+                                        <div class="mock-header-line" style="margin-bottom: 6px;">
+                                            <strong style="font-size: 11px;">#INV-1049</strong>
+                                            <span class="mock-seal">PAID</span>
+                                        </div>
+                                        <div class="mock-row"><span>PVC 40 sq.ft</span><strong>৳ 1,600</strong></div>
+                                        <div class="mock-row"><span>Glossy Sticker</span><strong>৳ 900</strong></div>
+                                        <div class="mock-row"><span>Grand Total</span><strong>৳ 2,500</strong></div>
+                                        <div class="mock-row"><span>Current Due</span><strong style="color: #059669;">৳ 0</strong></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 3: Due Collection & Ledger -->
+                            <div class="preview-panel" id="preview-panel-dues">
+                                <div class="mock-header-line">
+                                    <span class="mock-heading">Due Collection &amp; Transaction Tracing</span>
+                                    <span class="mock-chip green">Multi-Bill</span>
+                                </div>
+                                <div class="mock-card">
+                                    <div class="mock-row"><span>&#9745; #INV-1039 (Partial)</span><strong>৳ 2,000 → ৳ 500</strong></div>
+                                    <div class="mock-row"><span>&#9745; #INV-1042 (Discount)</span><strong>৳ 1,200 (-৳ 200)</strong></div>
+                                    <div class="mock-row"><span>Lump-Sum Credit</span><strong style="color: #059669;">৳ 1,500 Added</strong></div>
+                                </div>
+                                <div class="mock-card">
+                                    <div style="font-size: 10px; font-weight: 800; color: #475569; margin-bottom: 4px;">DAY-1 CLIENT PASSBOOK</div>
+                                    <div class="mock-row"><span>26 Dec • Bill #1039</span><strong>+৳ 2,000</strong></div>
+                                    <div class="mock-row"><span>28 Dec • Paid Cash</span><strong style="color: #059669;">-৳ 1,500</strong></div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 4: Staff Mode -->
+                            <div class="preview-panel" id="preview-panel-staff">
+                                <div class="mock-header-line">
+                                    <span class="mock-heading">Staff Production Desk</span>
+                                    <span class="mock-chip">৳ Hidden</span>
+                                </div>
+                                <div class="mock-card">
+                                    <div class="mock-row"><span>Slip #SL-019 • PVC Banner 8×3 ft</span><span class="mock-chip amber">Pending</span></div>
+                                    <div class="mock-row"><span>Slip #SL-018 • Visiting Card 1000 pcs</span><span class="mock-chip">Printing</span></div>
+                                    <div class="mock-row"><span>Slip #SL-017 • Sticker Roll</span><span class="mock-chip green">Delivered</span></div>
+                                </div>
+                                <div class="mock-card" style="background: #ecfdf5; border-color: #a7f3d0;">
+                                    <strong style="font-size: 11px; color: #065f46;">Zero Pricing Visibility:</strong>
+                                    <span style="display: block; font-size: 10.5px; color: #047857;">Operators send job slips and update work status without ever seeing rates, totals, or profit.</span>
+                                </div>
+                            </div>
+
+                            <!-- Tab 5: Press ID & Security -->
+                            <div class="preview-panel" id="preview-panel-security">
+                                <div class="mock-header-line">
+                                    <span class="mock-heading">Press ID Card &amp; Gesture Lock</span>
+                                    <span class="mock-chip">Code-39</span>
+                                </div>
+                                <div class="mock-id-card">
+                                    <div class="mock-avatar">MP</div>
+                                    <div>
+                                        <strong style="display: block; font-size: 13px; color: #0f2440;">Farhan Ahmed</strong>
+                                        <span style="display: block; font-size: 10.5px; color: #1d4ed8; font-weight: 700;">Digital Operator • EMP-002</span>
+                                        <div class="mock-barcode" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card">
+                                    <div class="mock-row"><span>Mouse-Click Gesture Lock</span><span class="mock-chip green">Enabled</span></div>
+                                    <div class="mock-row"><span>Manager Master Access Key</span><strong>Active</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Highlights Strip -->
+        <section class="trust-strip">
+            <div class="container trust-grid">
+                <div class="trust-item">
+                    <strong>2.7 MB</strong>
+                    <span data-i18n="trust1">Ultra-Light Installer</span>
+                </div>
+                <div class="trust-item">
+                    <strong>100% Offline</strong>
+                    <span data-i18n="trust2">Local SQLite Engine</span>
+                </div>
+                <div class="trust-item">
+                    <strong>Auto D:\</strong>
+                    <span data-i18n="trust3">Backup on App Exit</span>
+                </div>
+                <div class="trust-item">
+                    <strong>2 Modes</strong>
+                    <span data-i18n="trust4">Manager &amp; Staff Roles</span>
+                </div>
+                <div class="trust-item">
+                    <strong>EN + বাংলা</strong>
+                    <span data-i18n="trust5">3-Mode Language</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Bento Grid -->
+        <section id="features" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow" data-i18n="featEyebrow">Built for Real Print Presses</span>
+                    <h2 class="section-title" data-i18n="featTitle">Everything Your Press Counter Needs — Nothing It Doesn't</h2>
+                    <p class="section-desc" data-i18n="featDesc">Start with a clean blank slate and tailor every service, dimension, unit, and rate to match your actual shop workflow.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon blue">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                        </div>
+                        <h3 data-i18n="f1Title">Custom Service Builder</h3>
+                        <p data-i18n="f1Desc">Create unlimited services with Width × Height, custom units (Feet, Inch, Sq.ft, Pcs), single/multi finishing options, and Wholesale/Retail rates.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon sky">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/><line x1="7" y1="16" x2="11" y2="16"/></svg>
+                        </div>
+                        <h3 data-i18n="f2Title">Two-Way Live Billing &amp; PAID Seal</h3>
+                        <p data-i18n="f2Desc">Edit dimensions, quantity, rate, or even the grand total on either side — everything recalculates instantly with digital PAID seal support.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon emerald">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3 data-i18n="f3Title">Smart Due Desk &amp; Passbook</h3>
+                        <p data-i18n="f3Desc">Multi-bill checkbox payment, partial settlements, lump-sum credit, forgiven discounts, and full Day-1 chronological transaction tracing.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon indigo">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3 data-i18n="f4Title">Zero-Money Staff Mode</h3>
+                        <p data-i18n="f4Desc">Operators forward job slips directly to the manager's pending queue and update job statuses without ever seeing prices, totals, or dues.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon amber">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <h3 data-i18n="f5Title">Press ID Card &amp; Gesture Lock</h3>
+                        <p data-i18n="f5Desc">Printable hanging ID cards with real Code-39 barcodes, per-user mouse-click pattern lock, and a Manager Master Access Key.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon navy">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                        </div>
+                        <h3 data-i18n="f6Title">Safe SQLite &amp; Auto Drive Backup</h3>
+                        <p data-i18n="f6Desc">Stored safely in OS AppData — survives updates and reinstalls. Automatically writes dated SQLite backups to your secondary drive on exit.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-Step Setup -->
+        <section id="how-it-works" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow" data-i18n="howEyebrow">3 Simple Steps</span>
+                    <h2 class="section-title" data-i18n="howTitle">Go Live in Under 2 Minutes</h2>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <h3 data-i18n="s1Title">Download &amp; Install</h3>
+                        <p data-i18n="s1Desc">Download the tiny 2.7 MB Windows installer and complete setup in seconds — no extra database server needed.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <h3 data-i18n="s2Title">Register Your Press</h3>
+                        <p data-i18n="s2Desc">Fill in your shop name, owner details, and Super Admin email using the guided setup screen inside Hishab.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <h3 data-i18n="s3Title">Activate on WhatsApp</h3>
+                        <p data-i18n="s3Desc">Message us on WhatsApp to activate your shop license, then start creating custom services and bills right away.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy & Data Ownership -->
+        <section id="privacy" class="section-block">
+            <div class="container">
+                <div class="privacy-banner">
+                    <div class="privacy-grid">
+                        <div>
+                            <span class="privacy-eyebrow" data-i18n="privEyebrow">100% Data Ownership</span>
+                            <h2 class="privacy-title" data-i18n="privTitle">Your Business Accounts Never Leave Your Computer</h2>
+                            <p class="privacy-desc" data-i18n="privDesc">Unlike cloud accounting tools that store your customer list and revenue on someone else's server, Hishab keeps your entire database strictly on your own hard drive.</p>
+                        </div>
+
+                        <div class="privacy-points">
+                            <div class="privacy-point">
+                                <span class="privacy-check">&#10003;</span>
+                                <div>
+                                    <strong data-i18n="p1Title">Zero Developer Access to Sales Data</strong>
+                                    <span data-i18n="p1Desc">Invoices, rates, client ledgers, and staff records remain strictly in your local SQLite file.</span>
+                                </div>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="privacy-check">&#10003;</span>
+                                <div>
+                                    <strong data-i18n="p2Title">Reinstall-Safe Storage &amp; Auto Backup</strong>
+                                    <span data-i18n="p2Desc">Saved outside C:\Program Files with automatic dated copies to D:\ or E:\ every time you close.</span>
+                                </div>
+                            </div>
+                            <div class="privacy-point">
+                                <span class="privacy-check">&#10003;</span>
+                                <div>
+                                    <strong data-i18n="p3Title">Ethical 72-Hour Data Export Guarantee</strong>
+                                    <span data-i18n="p3Desc">Even if a subscription ends, you always get a 3-day rescue window to export all your records safely.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Requirements & FAQ -->
+        <section id="faq" class="section-block">
+            <div class="container req-faq-grid">
+                <div class="req-card">
+                    <h3 data-i18n="reqTitle">System Requirements</h3>
+                    <div class="req-row"><span data-i18n="reqOsLabel">Operating System</span><strong>Windows 10 / 11 (64-bit)</strong></div>
+                    <div class="req-row"><span data-i18n="reqSizeLabel">Installer Size</span><strong id="req-installer-size">2.7 MB</strong></div>
+                    <div class="req-row"><span data-i18n="reqRamLabel">Memory (RAM)</span><strong>4 GB+ recommended</strong></div>
+                    <div class="req-row"><span data-i18n="reqDiskLabel">Disk Space</span><strong>100 MB free</strong></div>
+                    <div class="req-row"><span data-i18n="reqNetLabel">Internet</span><strong data-i18n="reqNetVal">Works 100% Offline*</strong></div>
+                    <div class="req-row"><span data-i18n="reqBackupLabel">Auto Backup</span><strong>D:\ / E:\ / F:\ drive</strong></div>
+                    <p style="margin: 12px 0 0; font-size: 11.5px; color: #64748b;" data-i18n="reqFootnote">*Periodic brief internet check verifies license status.</p>
+                </div>
+
+                <div>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 16px;" data-i18n="faqTitle">Frequently Asked Questions</h2>
+                    <div class="faq-list">
+                        <div class="faq-item open">
+                            <button type="button" class="faq-question" onclick="toggleFaqItem(this)">
+                                <span data-i18n="q1">Does Hishab work without internet?</span>
+                                <span class="faq-plus">+</span>
+                            </button>
+                            <div class="faq-answer" data-i18n="a1">Yes. All billing, searching, due collections, staff job slips, and daily registers run 100% offline using a local SQLite database inside your PC.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" onclick="toggleFaqItem(this)">
+                                <span data-i18n="q2">Windows shows "Windows protected your PC" — is it safe?</span>
+                                <span class="faq-plus">+</span>
+                            </button>
+                            <div class="faq-answer" data-i18n="a2">Yes, that SmartScreen notice appears for newly released indie Windows installers before Microsoft builds reputation. Simply click "More info" and then "Run anyway".</div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" onclick="toggleFaqItem(this)">
+                                <span data-i18n="q3">Will updating or reinstalling delete my shop's accounts?</span>
+                                <span class="faq-plus">+</span>
+                            </button>
+                            <div class="faq-answer" data-i18n="a3">No. Your database lives safely inside OS AppData (not Program Files), and Hishab creates dated automatic backups on your secondary drive every time you close the app.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" onclick="toggleFaqItem(this)">
+                                <span data-i18n="q4">Can I switch between English and Bangla inside the app?</span>
+                                <span class="faq-plus">+</span>
+                            </button>
+                            <div class="faq-answer" data-i18n="a4">Yes. Both Manager and Staff settings support 3 instant language modes: English, বাংলা, and BN + ENG side-by-side.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button type="button" class="faq-question" onclick="toggleFaqItem(this)">
+                                <span data-i18n="q5">How do I activate my shop license or get support?</span>
+                                <span class="faq-plus">+</span>
+                            </button>
+                            <div class="faq-answer" data-i18n="a5">Click any WhatsApp button on this page to contact us directly for activation, setup help, or multi-PC shop support.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="section-block" style="padding-top: 12px;">
+            <div class="container">
+                <div class="final-cta">
+                    <h2 data-i18n="ctaTitle">Ready to Upgrade Your Printing Press?</h2>
+                    <p data-i18n="ctaDesc">Download Hishab for Windows now and run your billing, due collection, and staff operations faster than ever.</p>
+                    <div class="final-cta-actions">
+                        <button type="button" class="btn-primary-download" onclick="startWindowsDownload()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span data-i18n="ctaDownloadBtn">Download Hishab (.exe)</span>
+                        </button>
+                        <a href="#" class="btn-secondary-whatsapp whatsapp-link" target="_blank" rel="noopener">
+                            <span data-i18n="ctaWhatsAppBtn">Message on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="assets/favicon.png" alt="Hishab" width="24" height="24" style="border-radius: 6px;">
+                <span data-i18n="footerCopy">&copy; 2026 Hishab. Offline-First ERP for Printing Presses.</span>
+            </div>
+            <div class="footer-links">
+                <a href="#features" data-i18n="navFeatures">Features</a>
+                <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+                <a id="footer-releases-link" href="https://github.com/ImranPasha247/Hishab-System/releases/latest" target="_blank" rel="noopener" data-i18n="footerReleases">GitHub Releases</a>
+                <a href="#" class="whatsapp-link" target="_blank" rel="noopener" data-i18n="footerWhatsApp">WhatsApp Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download & Windows SmartScreen Guide Modal -->
+    <div id="download-guide-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="download-modal-title" onclick="handleModalBackdropClick(event)">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <h3 id="download-modal-title" class="modal-title" data-i18n="modalTitle">Your Download Has Started!</h3>
+                    <p class="modal-subtitle" id="modal-file-summary" data-i18n="modalSubtitle">Hishab Windows Setup (v1.0.0 • 2.7 MB)</p>
+                </div>
+                <button type="button" class="modal-close-btn" aria-label="Close" onclick="closeDownloadModal()">&times;</button>
+            </div>
+
+            <div class="smartscreen-box">
+                <strong data-i18n="ssTitle">If Windows SmartScreen appears on first install:</strong>
+                <ol>
+                    <li data-i18n="ssStep1">Click <strong>"More info"</strong> on the blue SmartScreen prompt.</li>
+                    <li data-i18n="ssStep2">Click <strong>"Run anyway"</strong> to launch the Hishab installer safely.</li>
+                    <li data-i18n="ssStep3">Open Hishab and message us on WhatsApp to activate your shop license.</li>
+                </ol>
+            </div>
+
+            <div class="modal-actions">
+                <a id="modal-direct-download-link" href="#" class="modal-link-btn primary" download data-i18n="modalRetryBtn">Download Again</a>
+                <a id="modal-releases-link" href="https://github.com/ImranPasha247/Hishab-System/releases/latest" target="_blank" rel="noopener" class="modal-link-btn" data-i18n="modalReleasesBtn">Open Releases Page</a>
+                <a href="#" class="modal-link-btn whatsapp whatsapp-link" target="_blank" rel="noopener" data-i18n="modalWhatsAppBtn">WhatsApp Help</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="site-toast" class="site-toast hidden" role="status"></div>
+
+    <script src="script/site-config.js"></script>
+    <script src="script/main.js"></script>
+</body>
+</html>

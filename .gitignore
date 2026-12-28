@@ -1,0 +1,5 @@
+# website/.gitignore
+.DS_Store
+Thumbs.db
+*.exe
+*.log
