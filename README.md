@@ -3,7 +3,7 @@
 
 **Hishab** is a fast, lightweight, offline-first desktop ERP built for digital and laser printing presses on Windows 10/11 (64-bit).
 
-- **Official Website:** [https://imranpasha247.github.io/Hishab-System/](https://imranpasha247.github.io/Hishab-System/)
+- **Hosting:** Deployed via **Vercel** (`npm run build` → `dist/`) with hardened HTTP security headers, Smart Domain Lock, DevTools protection, CSS minification, and JS obfuscation.
 - **Latest Windows Installer:** [GitHub Releases](https://github.com/ImranPasha247/Hishab-System/releases/latest)
 - **Installer Size:** ~2.7 MB (NSIS Setup for Windows 10/11 64-bit)
 
@@ -19,3 +19,4 @@
 ## Quick Configuration
 
 To update the WhatsApp support number or release metadata, edit `script/site-config.js`.
+When deploying on Vercel, set `ALLOWED_DOMAINS` in Environment Variables only if you attach custom domains beyond Vercel's automatic deployment URLs.
