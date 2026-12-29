@@ -6,25 +6,23 @@ const siteTranslations = {
         navHow: 'How It Works',
         navPrivacy: 'Privacy',
         navFaq: 'FAQ',
-        navWhatsApp: 'WhatsApp',
         navDownload: 'Download',
-        heroBadge: 'Windows 10 / 11 (64-bit) • Offline SQLite • Only 2.7 MB',
+        heroBadge: 'Windows 10 / 11 (64-bit) • Offline Desktop ERP',
         heroTitlePart1: 'Smart Offline Accounting & Press ERP for',
         heroTitleHighlight: 'Modern Print Shops',
         heroSubtitle: 'Create custom printing services, calculate bills live, track customer dues from Day 1, and let staff forward job slips — without exposing a single taka of your business data.',
-        heroDownloadBtn: 'Download for Windows (.exe — 2.7 MB)',
-        heroWhatsAppBtn: 'Activate on WhatsApp',
+        heroDownloadBtn: 'Download for Windows (.exe)',
         heroMeta1: 'Zero monthly server bill',
-        heroMeta2: 'Auto D:\\ drive backup',
+        heroMeta2: 'Local Wi-Fi Multi-PC Sync',
         heroMeta3: 'English & বাংলা ready',
         tabDashboard: 'Dashboard',
         tabBilling: 'Live Billing',
         tabDues: 'Due & Ledger',
         tabStaff: 'Staff Mode',
         tabSecurity: 'ID & Lock',
-        trust1: 'Ultra-Light Installer',
-        trust2: 'Local SQLite Engine',
-        trust3: 'Backup on App Exit',
+        trust1: 'Store Wi-Fi Sync',
+        trust2: 'Local Press Engine',
+        trust3: '24/7 Order Tracking',
         trust4: 'Manager & Staff Roles',
         trust5: '3-Mode Language',
         featEyebrow: 'Built for Real Print Presses',
@@ -40,23 +38,23 @@ const siteTranslations = {
         f4Desc: "Operators forward job slips directly to the manager's pending queue and update job statuses without ever seeing prices, totals, or dues.",
         f5Title: 'Press ID Card & Gesture Lock',
         f5Desc: 'Printable hanging ID cards with real Code-39 barcodes, per-user mouse-click pattern lock, and a Manager Master Access Key.',
-        f6Title: 'Safe SQLite & Auto Drive Backup',
-        f6Desc: 'Stored safely in OS AppData — survives updates and reinstalls. Automatically writes dated SQLite backups to your secondary drive on exit.',
+        f6Title: 'Safe Local Storage & Auto Backup',
+        f6Desc: 'Stored safely in OS AppData — survives updates and reinstalls with automatic safety backups on exit.',
         howEyebrow: '3 Simple Steps',
         howTitle: 'Go Live in Under 2 Minutes',
         s1Title: 'Download & Install',
-        s1Desc: 'Download the tiny 2.7 MB Windows installer and complete setup in seconds — no extra database server needed.',
+        s1Desc: 'Download the Windows installer and complete setup in seconds — no extra database server needed.',
         s2Title: 'Register Your Press',
         s2Desc: 'Fill in your shop name, owner details, and Super Admin email using the guided setup screen inside Hishab.',
-        s3Title: 'Activate on WhatsApp',
-        s3Desc: 'Message us on WhatsApp to activate your shop license, then start creating custom services and bills right away.',
+        s3Title: 'Instant In-App Activation',
+        s3Desc: 'Submit your registration inside Hishab\'s guided setup screen and knock for instant license approval directly from the app.',
         privEyebrow: '100% Data Ownership',
         privTitle: 'Your Business Accounts Never Leave Your Computer',
         privDesc: "Unlike cloud accounting tools that store your customer list and revenue on someone else's server, Hishab keeps your entire database strictly on your own hard drive.",
         p1Title: 'Zero Developer Access to Sales Data',
-        p1Desc: 'Invoices, rates, client ledgers, and staff records remain strictly in your local SQLite file.',
+        p1Desc: 'Invoices, rates, client ledgers, and staff records remain strictly in your local computer database.',
         p2Title: 'Reinstall-Safe Storage & Auto Backup',
-        p2Desc: 'Saved outside C:\\Program Files with automatic dated copies to D:\\ or E:\\ every time you close.',
+        p2Desc: 'Saved outside C:\\Program Files with automatic dated safety backups every time you close the app.',
         p3Title: 'Ethical 72-Hour Data Export Guarantee',
         p3Desc: 'Even if a subscription ends, you always get a 3-day rescue window to export all your records safely.',
         reqTitle: 'System Requirements',
@@ -67,59 +65,54 @@ const siteTranslations = {
         reqNetLabel: 'Internet',
         reqNetVal: 'Works 100% Offline*',
         reqBackupLabel: 'Auto Backup',
+        reqBackupVal: 'Automatic Safety Backups',
         reqFootnote: '*Periodic brief internet check verifies license status.',
         faqTitle: 'Frequently Asked Questions',
         q1: 'Does Hishab work without internet?',
-        a1: 'Yes. All billing, searching, due collections, staff job slips, and daily registers run 100% offline using a local SQLite database inside your PC.',
+        a1: 'Yes. All billing, searching, due collections, staff job slips, and daily registers run 100% offline using your computer\'s local database.',
         q2: 'Windows shows "Windows protected your PC" — is it safe?',
         a2: 'Yes, that SmartScreen notice appears for newly released indie Windows installers before Microsoft builds reputation. Simply click "More info" and then "Run anyway".',
         q3: "Will updating or reinstalling delete my shop's accounts?",
-        a3: 'No. Your database lives safely inside OS AppData (not Program Files), and Hishab creates dated automatic backups on your secondary drive every time you close the app.',
+        a3: 'No. Your database lives safely inside OS AppData (not Program Files), and Hishab creates automatic safety backups every time you close the app.',
         q4: 'Can I switch between English and Bangla inside the app?',
         a4: 'Yes. Both Manager and Staff settings support 3 instant language modes: English, বাংলা, and BN + ENG side-by-side.',
         q5: 'How do I activate my shop license or get support?',
-        a5: 'Click any WhatsApp button on this page to contact us directly for activation, setup help, or multi-PC shop support.',
+        a5: 'Complete the guided registration screen inside Hishab and use the built-in activation knock button for instant approval & support.',
         ctaTitle: 'Ready to Upgrade Your Printing Press?',
         ctaDesc: 'Download Hishab for Windows now and run your billing, due collection, and staff operations faster than ever.',
         ctaDownloadBtn: 'Download Hishab (.exe)',
-        ctaWhatsAppBtn: 'Message on WhatsApp',
         footerCopy: '© 2026 Hishab. Offline-First ERP for Printing Presses.',
-        footerReleases: 'GitHub Releases',
-        footerWhatsApp: 'WhatsApp Support',
         modalTitle: 'Your Download Has Started!',
-        modalSubtitle: 'Hishab Windows Setup (v1.0.0 • 2.7 MB)',
+        modalSubtitle: 'Hishab Windows Setup (v1.4.2 • 3.9 MB)',
         ssTitle: 'If Windows SmartScreen appears on first install:',
         ssStep1: 'Click "More info" on the blue SmartScreen prompt.',
         ssStep2: 'Click "Run anyway" to launch the Hishab installer safely.',
-        ssStep3: 'Open Hishab and message us on WhatsApp to activate your shop license.',
+        ssStep3: 'Open Hishab and complete the guided setup screen to activate your shop license.',
         modalRetryBtn: 'Download Again',
-        modalReleasesBtn: 'Open Releases Page',
-        modalWhatsAppBtn: 'WhatsApp Help'
+        modalReleasesBtn: 'Open Releases Page'
     },
     bn: {
         navFeatures: 'ফিচারসমূহ',
         navHow: 'কীভাবে শুরু করবেন',
         navPrivacy: 'গোপনীয়তা',
         navFaq: 'প্রশ্নোত্তর',
-        navWhatsApp: 'WhatsApp',
         navDownload: 'ডাউনলোড',
-        heroBadge: 'Windows 10 / 11 (64-bit) • অফলাইন SQLite • মাত্র 2.7 MB',
+        heroBadge: 'Windows 10 / 11 (64-bit) • অফলাইন ডেস্কটপ ERP',
         heroTitlePart1: 'আধুনিক প্রিন্টিং প্রেসের জন্য স্মার্ট অফলাইন হিসাব ও',
         heroTitleHighlight: 'প্রেস ERP সফটওয়্যার',
         heroSubtitle: 'নিজের মতো সার্ভিস বানান, লাইভ বিল হিসাব করুন, প্রথম দিন থেকে বাকি খাতা ট্র্যাক করুন এবং স্টাফদের দিয়ে জব স্লিপ পাঠান — ১ টাকার হিসাবও পিসির বাইরে যাবে না।',
-        heroDownloadBtn: 'Windows-এর জন্য ডাউনলোড (.exe — 2.7 MB)',
-        heroWhatsAppBtn: 'WhatsApp-এ অ্যাক্টিভেট করুন',
+        heroDownloadBtn: 'Windows-এর জন্য ডাউনলোড (.exe)',
         heroMeta1: 'কোনো মাসিক সার্ভার খরচ নেই',
-        heroMeta2: 'অটো D:\\ ড্রাইভ ব্যাকআপ',
+        heroMeta2: 'লোকাল Wi-Fi মাল্টি-পিসি সিঙ্ক',
         heroMeta3: 'English ও বাংলা সাপোর্ট',
         tabDashboard: 'ড্যাশবোর্ড',
         tabBilling: 'লাইভ বিলিং',
         tabDues: 'বাকি ও খাতা',
         tabStaff: 'স্টাফ মোড',
         tabSecurity: 'ID ও লক',
-        trust1: 'অতি হালকা ইনস্টলার',
-        trust2: 'লোকাল SQLite ডাটাবেস',
-        trust3: 'বন্ধ করলেই অটো ব্যাকআপ',
+        trust1: 'স্টোর Wi-Fi সিঙ্ক',
+        trust2: 'লোকাল প্রেস ইঞ্জিন',
+        trust3: '২৪/৭ অর্ডার ট্র্যাকিং',
         trust4: 'ম্যানেজার ও স্টাফ মোড',
         trust5: '৩-মোডের ভাষা সুবিধা',
         featEyebrow: 'বাস্তব প্রেসের কাজের জন্য তৈরি',
@@ -135,23 +128,23 @@ const siteTranslations = {
         f4Desc: 'অপারেটররা কোনো রেট বা টাকার অংক না দেখেই জব স্লিপ ম্যানেজারের কিউতে পাঠাতে ও কাজের স্ট্যাটাস আপডেট করতে পারবে।',
         f5Title: 'প্রেস ID কার্ড ও জেসচার লক',
         f5Desc: 'আসল Code-39 বারকোডসহ প্রিন্টযোগ্য ID কার্ড, আলাদা মাউস-ক্লিক প্যাটার্ন লক এবং ম্যানেজার মাস্টার অ্যাক্সেস কী।',
-        f6Title: 'নিরাপদ SQLite ও অটো ব্যাকআপ',
-        f6Desc: 'OS AppData-তে নিরাপদে সংরক্ষিত থাকে — আপডেট বা আনইনস্টলে ডেটা মুছবে না। অ্যাপ বন্ধ করলেই অন্য ড্রাইভে তারিখসহ ব্যাকআপ হয়।',
+        f6Title: 'নিরাপদ লোকাল স্টোরেজ ও অটো ব্যাকআপ',
+        f6Desc: 'OS AppData-তে নিরাপদে সংরক্ষিত থাকে — আপডেট বা আনইনস্টলে ডেটা মুছবে না এবং অ্যাপ বন্ধ করলেই অটো সেফটি ব্যাকআপ হয়।',
         howEyebrow: 'মাত্র ৩টি সহজ ধাপ',
         howTitle: '২ মিনিটেরও কম সময়ে চালু করুন',
         s1Title: 'ডাউনলোড ও ইনস্টল করুন',
-        s1Desc: 'মাত্র 2.7 MB-এর Windows ইনস্টলার ডাউনলোড করে কয়েক সেকেন্ডেই ইনস্টল করুন — বাড়তি কোনো সার্ভার লাগবে না।',
+        s1Desc: 'Windows ইনস্টলার ডাউনলোড করে কয়েক সেকেন্ডেই ইনস্টল করুন — বাড়তি কোনো সার্ভার লাগবে না।',
         s2Title: 'প্রেস রেজিস্ট্রেশন করুন',
         s2Desc: 'Hishab ওপেন করে দোকানের নাম, মালিকের তথ্য ও Super Admin ইমেইল দিয়ে রেজিস্ট্রেশন ফর্ম পূরণ করুন।',
-        s3Title: 'WhatsApp-এ অ্যাক্টিভেশন নিন',
-        s3Desc: 'WhatsApp-এ মেসেজ দিয়ে লাইসেন্স অ্যাক্টিভেট করেই নিজের মতো সার্ভিস ও বিল তৈরি শুরু করুন।',
+        s3Title: 'সফটওয়্যার থেকেই দ্রুত অ্যাক্টিভেশন',
+        s3Desc: 'সফটওয়্যারের ভেতর থেকে রেজিস্ট্রেশন সাবমিট করে সরাসরি লাইসেন্স অ্যাক্টিভেশনের জন্য নক করুন ও কাজ শুরু করুন।',
         privEyebrow: '১০০% ডেটা মালিকানা আপনার',
         privTitle: 'আপনার ব্যবসার হিসাব কখনোই কম্পিউটারের বাইরে যায় না',
         privDesc: 'অন্যান্য ক্লাউড সফটওয়্যারের মতো আপনার কাস্টমার তালিকা বা আয়ের হিসাব কোনো বাইরের সার্ভারে জমা থাকে না — সবকিছু থাকে শুধু আপনার হার্ডড্রাইভে।',
         p1Title: 'বিক্রির ডেটায় ডেভেলপারের কোনো অ্যাক্সেস নেই',
-        p1Desc: 'বিল, রেট, বাকি খাতা ও কর্মীর সব তথ্য শুধু আপনার লোকাল SQLite ফাইলেই সংরক্ষিত থাকে।',
-        p2Title: 'রি-ইনস্টল সেফ ও অটো ড্রাইভ ব্যাকআপ',
-        p2Desc: 'C:\\Program Files-এর বাইরে সেভ হয় এবং বন্ধ করলেই D:\\ বা E:\\ ড্রাইভে অটো ব্যাকআপ কপি জমা থাকে।',
+        p1Desc: 'বিল, রেট, বাকি খাতা ও কর্মীর সব তথ্য শুধু আপনার লোকাল কম্পিউটার ডাটাবেসেই সংরক্ষিত থাকে।',
+        p2Title: 'রি-ইনস্টল সেফ ও অটো ব্যাকআপ',
+        p2Desc: 'C:\\Program Files-এর বাইরে সেভ হয় এবং বন্ধ করলেই স্বয়ংক্রিয়ভাবে তারিখসহ সেফটি ব্যাকআপ কপি জমা থাকে।',
         p3Title: '৭২ ঘণ্টার নৈতিক ডেটা এক্সপোর্ট গ্যারান্টি',
         p3Desc: 'কখনো সাবস্ক্রিপশন বন্ধ হলেও ৩ দিন সময় পাবেন নিজের সব হিসাব নিরাপদে এক্সপোর্ট করে নেওয়ার জন্য।',
         reqTitle: 'সিস্টেম রিকোয়ারমেন্টস',
@@ -162,34 +155,31 @@ const siteTranslations = {
         reqNetLabel: 'ইন্টারনেট',
         reqNetVal: '১০০% অফলাইনে চলে*',
         reqBackupLabel: 'অটো ব্যাকআপ',
+        reqBackupVal: 'স্বয়ংক্রিয় সেফটি ব্যাকআপ',
         reqFootnote: '*মাঝে মাঝে শুধু লাইসেন্স স্ট্যাটাস যাচাইয়ের জন্য ১ সেকেন্ড ইন্টারনেট লাগে।',
         faqTitle: 'সাধারণ প্রশ্নোত্তর (FAQ)',
         q1: 'Hishab কি ইন্টারনেট ছাড়াই চলে?',
-        a1: 'হ্যাঁ। বিল তৈরি, সার্চ, বাকি আদায়, জব স্লিপ ও দৈনিক রেজিস্টার — সব কাজই আপনার পিসির লোকাল SQLite ডাটাবেস দিয়ে ১০০% অফলাইনে চলে।',
+        a1: 'হ্যাঁ। বিল তৈরি, সার্চ, বাকি আদায়, জব স্লিপ ও দৈনিক রেজিস্টার — সব কাজই আপনার পিসির লোকাল ডাটাবেস দিয়ে ১০০% অফলাইনে চলে।',
         q2: 'ইনস্টলের সময় "Windows protected your PC" দেখালে কি নিরাপদ?',
         a2: 'হ্যাঁ, নতুন Windows সফটওয়্যারের ক্ষেত্রে শুরুতে Microsoft SmartScreen এই নোটিশ দেখায়। শুধু "More info"-তে ক্লিক করে "Run anyway" চাপুন।',
         q3: 'সফটওয়্যার আপডেট বা রি-ইনস্টল করলে কি হিসাব মুছে যাবে?',
-        a3: 'একদমই না। আপনার ডাটাবেস নিরাপদে OS AppData ফোল্ডারে থাকে এবং অ্যাপ বন্ধ করার সময় অটোমেটিক অন্য ড্রাইভে ব্যাকআপ তৈরি হয়।',
+        a3: 'একদমই না। আপনার ডাটাবেস নিরাপদে OS AppData ফোল্ডারে থাকে এবং অ্যাপ বন্ধ করার সময় অটোমেটিক সেফটি ব্যাকআপ তৈরি হয়।',
         q4: 'অ্যাপের ভেতর কি বাংলা ও ইংরেজি দুটোতেই কাজ করা যাবে?',
         a4: 'হ্যাঁ। ম্যানেজার ও স্টাফ উভয় সেটিংসেই ৩টি ভাষা মোড আছে: English, বাংলা এবং BN + ENG একসাথে।',
         q5: 'লাইসেন্স অ্যাক্টিভেশন বা সাপোর্টের জন্য কীভাবে যোগাযোগ করব?',
-        a5: 'এই পেজের যেকোনো WhatsApp বাটনে ক্লিক করে সরাসরি মেসেজ করুন — অ্যাক্টিভেশন, সেটআপ ও মাল্টি-পিসি সাপোর্টের জন্য আমরা পাশে আছি।',
+        a5: 'সফটওয়্যার ওপেন করে গাইডেড রেজিস্ট্রেশন স্ক্রিন সম্পন্ন করুন এবং ভেতরের অ্যাক্টিভেশন নক বাটন দিয়ে সরাসরি অনুমোদন ও সাপোর্ট নিন।',
         ctaTitle: 'আপনার প্রিন্টিং প্রেস ডিজিটাল করতে প্রস্তুত?',
         ctaDesc: 'এখনই Hishab ডাউনলোড করুন এবং বিলিং, বাকি আদায় ও স্টাফ অপারেশন চালান আরও দ্রুত ও নির্ভুলভাবে।',
         ctaDownloadBtn: 'Hishab ডাউনলোড করুন (.exe)',
-        ctaWhatsAppBtn: 'WhatsApp-এ মেসেজ দিন',
         footerCopy: '© 2026 Hishab. প্রিন্টিং প্রেসের জন্য অফলাইন-ফার্স্ট ERP।',
-        footerReleases: 'GitHub Releases',
-        footerWhatsApp: 'WhatsApp সাপোর্ট',
         modalTitle: 'ডাউনলোড শুরু হয়েছে!',
-        modalSubtitle: 'Hishab Windows Setup (v1.0.0 • 2.7 MB)',
+        modalSubtitle: 'Hishab Windows Setup (v1.4.2 • 3.9 MB)',
         ssTitle: 'প্রথমবার ইনস্টলে Windows SmartScreen এলে যা করবেন:',
         ssStep1: 'নীল SmartScreen উইন্ডোতে "More info"-তে ক্লিক করুন।',
         ssStep2: 'এরপর "Run anyway" বাটনে ক্লিক করে নিরাপদে ইনস্টল শুরু করুন।',
-        ssStep3: 'Hishab ওপেন করে WhatsApp-এ মেসেজ দিয়ে শপ লাইসেন্স অ্যাক্টিভেট করুন।',
+        ssStep3: 'Hishab ওপেন করে গাইডেড সেটআপ স্ক্রিন থেকে শপ লাইসেন্স অ্যাক্টিভেট করুন।',
         modalRetryBtn: 'আবার ডাউনলোড করুন',
-        modalReleasesBtn: 'Releases পেজ খুলুন',
-        modalWhatsAppBtn: 'WhatsApp সাহায্য'
+        modalReleasesBtn: 'Releases পেজ খুলুন'
     }
 };
 
@@ -199,15 +189,14 @@ let toastTimerId = null;
 function getSiteConfig() {
     return window.hishabSiteConfig || {
         appName: 'Hishab',
-        version: '1.0.0',
-        installerFileName: 'Hishab-Setup-1.0.0-x64.exe',
-        installerSize: '2.7 MB',
+        version: '1.4.2',
+        installerFileName: 'Hishab-Setup-Latest-x64.exe',
+        installerSize: '3.9 MB',
         githubOwner: 'ImranPasha247',
         githubRepo: 'Hishab-System',
-        downloadUrl: 'https://github.com/ImranPasha247/Hishab-System/releases/latest/download/Hishab-Setup-1.0.0-x64.exe',
-        releasesPageUrl: 'https://github.com/ImranPasha247/Hishab-System/releases/latest',
-        whatsappNumber: '8801XXXXXXXXX',
-        whatsappMessage: 'Assalamu Alaikum! I downloaded Hishab Desktop ERP and want to activate my press license.'
+        githubProfileUrl: 'https://github.com/ImranPasha247',
+        downloadUrl: 'https://github.com/ImranPasha247/Hishab-System/releases/latest/download/Hishab-Setup-Latest-x64.exe',
+        releasesPageUrl: 'https://github.com/ImranPasha247/Hishab-System/releases/latest'
     };
 }
 
@@ -222,33 +211,8 @@ function showSiteToast(message) {
     }, 3800);
 }
 
-function buildWhatsAppUrl() {
-    const cfg = getSiteConfig();
-    const digits = String(cfg.whatsappNumber || '').replace(/\D/g, '');
-    if (!digits || String(cfg.whatsappNumber || '').toUpperCase().includes('X')) {
-        return '';
-    }
-    const text = encodeURIComponent(cfg.whatsappMessage || 'Hello, I want to activate Hishab.');
-    return 'https://wa.me/' + digits + '?text=' + text;
-}
-
 function syncWhatsAppLinks() {
-    const url = buildWhatsAppUrl();
-    document.querySelectorAll('.whatsapp-link').forEach(function (link) {
-        if (url) {
-            link.setAttribute('href', url);
-            link.onclick = null;
-        } else {
-            link.setAttribute('href', '#contact-whatsapp');
-            link.onclick = function (event) {
-                event.preventDefault();
-                const msg = currentSiteLang === 'bn'
-                    ? 'WhatsApp নম্বর সেট করতে script/site-config.js ফাইলে whatsappNumber আপডেট করুন।'
-                    : 'Set your real WhatsApp number in script/site-config.js (whatsappNumber).';
-                showSiteToast(msg);
-            };
-        }
-    });
+    // WhatsApp contact moved inside the desktop software registration flow.
 }
 
 function setSiteLanguage(lang) {

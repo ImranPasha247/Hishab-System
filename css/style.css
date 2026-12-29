@@ -1137,6 +1137,27 @@ img {
     color: var(--royal-blue);
 }
 
+.footer-github-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    color: var(--navy-deep);
+    font-weight: 700;
+    box-shadow: 0 4px 12px -6px rgba(15, 36, 64, 0.16);
+    transition: transform 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.footer-github-link:hover {
+    transform: translateY(-1px);
+    border-color: #93c5fd;
+    color: var(--royal-blue);
+    box-shadow: 0 8px 18px -8px rgba(29, 78, 216, 0.28);
+}
+
 /* Download & SmartScreen Modal */
 .modal-backdrop {
     position: fixed;
