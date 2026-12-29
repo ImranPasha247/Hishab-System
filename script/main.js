@@ -357,8 +357,30 @@ function handleModalBackdropClick(event) {
 
 function syncLatestGitHubRelease() {
     const cfg = getSiteConfig();
-    if (!cfg.githubOwner || !cfg.githubRepo || typeof fetch !== 'function') return;
+    if (typeof fetch !== 'function') return;
 
+    // 1. Prefer our rate-limit-free Cloudflare Worker proxy (reads latest.json, not api.github.com)
+    if (cfg.releaseApiUrl) {
+        fetch(cfg.releaseApiUrl)
+            .then(function (res) {
+                if (!res.ok) return null;
+                return res.json();
+            })
+            .then(function (data) {
+                if (!data || !data.ok || !data.version) return;
+                cfg.version = String(data.version).replace(/^v/i, '');
+                if (data.downloadUrl) cfg.downloadUrl = data.downloadUrl;
+                if (data.installerFileName) cfg.installerFileName = data.installerFileName;
+                if (data.releasesPageUrl) cfg.releasesPageUrl = data.releasesPageUrl;
+                updateVersionLabels();
+            })
+            .catch(function () {
+                // Keep updated fallback version & stable Hishab-Setup-Latest-x64.exe download URL
+            });
+        return;
+    }
+
+    if (!cfg.githubOwner || !cfg.githubRepo) return;
     const apiUrl = 'https://api.github.com/repos/' + cfg.githubOwner + '/' + cfg.githubRepo + '/releases/latest';
     fetch(apiUrl, { headers: { Accept: 'application/vnd.github+json' } })
         .then(function (res) {
@@ -385,7 +407,7 @@ function syncLatestGitHubRelease() {
             updateVersionLabels();
         })
         .catch(function () {
-            // Keep configured fallback version and download URL if offline or before first release
+            // Keep configured fallback version and download URL
         });
 }
 
