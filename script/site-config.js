@@ -3,9 +3,9 @@
 // Edit ONLY this file to update your version or download link.
 window.hishabSiteConfig = {
     appName: 'Hishab',
-    version: '1.4.4',
+    version: '1.4.5',
     installerFileName: 'Hishab-Setup-Latest-x64.exe',
-    installerSize: '4.0 MB',
+    installerSize: '4.2 MB',
     githubOwner: 'ImranPasha247',
     githubRepo: 'Hishab-System',
     githubProfileUrl: 'https://github.com/ImranPasha247',
