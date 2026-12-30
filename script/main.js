@@ -319,41 +319,59 @@ function handleModalBackdropClick(event) {
     }
 }
 
-function syncLatestGitHubRelease() {
-    const cfg = getSiteConfig();
-    if (typeof fetch !== 'function') return;
+let isCheckingSiteRelease = false;
 
-    // 1. Prefer our rate-limit-free Cloudflare Worker proxy (reads latest.json, not api.github.com)
+function syncLatestGitHubRelease(isBackgroundCheck) {
+    const cfg = getSiteConfig();
+    if (typeof fetch !== 'function' || isCheckingSiteRelease) return;
+    isCheckingSiteRelease = true;
+    const prevVersion = String(cfg.version || '').replace(/^v/i, '');
+
+    // 1. Prefer our rate-limit-free Cloudflare Worker proxy with strict zero-cache busting
     if (cfg.releaseApiUrl) {
-        fetch(cfg.releaseApiUrl)
+        const sep = cfg.releaseApiUrl.includes('?') ? '&' : '?';
+        fetch(cfg.releaseApiUrl + sep + 't=' + Date.now(), { cache: 'no-store' })
             .then(function (res) {
                 if (!res.ok) return null;
                 return res.json();
             })
             .then(function (data) {
                 if (!data || !data.ok || !data.version) return;
-                cfg.version = String(data.version).replace(/^v/i, '');
+                const nextVersion = String(data.version).replace(/^v/i, '');
+                cfg.version = nextVersion;
                 if (data.downloadUrl) cfg.downloadUrl = data.downloadUrl;
                 if (data.installerFileName) cfg.installerFileName = data.installerFileName;
                 if (data.releasesPageUrl) cfg.releasesPageUrl = data.releasesPageUrl;
                 updateVersionLabels();
+                if (isBackgroundCheck && nextVersion && prevVersion && nextVersion !== prevVersion) {
+                    showSiteToast(currentSiteLang === 'bn'
+                        ? ('নতুন ভার্সন v' + nextVersion + ' লাইভ হয়েছে!')
+                        : ('New version v' + nextVersion + ' is now live!'));
+                }
             })
             .catch(function () {
                 // Keep updated fallback version & stable Hishab-Setup-Latest-x64.exe download URL
+            })
+            .finally(function () {
+                isCheckingSiteRelease = false;
             });
         return;
     }
 
-    if (!cfg.githubOwner || !cfg.githubRepo) return;
-    const apiUrl = 'https://api.github.com/repos/' + cfg.githubOwner + '/' + cfg.githubRepo + '/releases/latest';
-    fetch(apiUrl, { headers: { Accept: 'application/vnd.github+json' } })
+    if (!cfg.githubOwner || !cfg.githubRepo) {
+        isCheckingSiteRelease = false;
+        return;
+    }
+    const apiUrl = 'https://api.github.com/repos/' + cfg.githubOwner + '/' + cfg.githubRepo + '/releases/latest?t=' + Date.now();
+    fetch(apiUrl, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } })
         .then(function (res) {
             if (!res.ok) return null;
             return res.json();
         })
         .then(function (release) {
             if (!release || !release.tag_name) return;
-            cfg.version = String(release.tag_name).replace(/^v/i, '');
+            const nextVersion = String(release.tag_name).replace(/^v/i, '');
+            cfg.version = nextVersion;
             if (release.html_url) cfg.releasesPageUrl = release.html_url;
 
             if (Array.isArray(release.assets)) {
@@ -369,9 +387,17 @@ function syncLatestGitHubRelease() {
                 }
             }
             updateVersionLabels();
+            if (isBackgroundCheck && nextVersion && prevVersion && nextVersion !== prevVersion) {
+                showSiteToast(currentSiteLang === 'bn'
+                    ? ('নতুন ভার্সন v' + nextVersion + ' লাইভ হয়েছে!')
+                    : ('New version v' + nextVersion + ' is now live!'));
+            }
         })
         .catch(function () {
             // Keep configured fallback version and download URL
+        })
+        .finally(function () {
+            isCheckingSiteRelease = false;
         });
 }
 
@@ -386,7 +412,25 @@ function initializeWebsite() {
 
     syncWhatsAppLinks();
     setSiteLanguage(savedLang);
-    syncLatestGitHubRelease();
+    syncLatestGitHubRelease(false);
+
+    // Re-check automatically when Brave restores a tab, switches back, or stays open
+    window.addEventListener('pageshow', function () {
+        syncLatestGitHubRelease(true);
+    });
+    window.addEventListener('focus', function () {
+        syncLatestGitHubRelease(true);
+    });
+    document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'visible') {
+            syncLatestGitHubRelease(true);
+        }
+    });
+    setInterval(function () {
+        if (document.visibilityState === 'visible') {
+            syncLatestGitHubRelease(true);
+        }
+    }, 60000);
 
     document.addEventListener('keydown', function (event) {
         if (event.key === 'Escape') {
